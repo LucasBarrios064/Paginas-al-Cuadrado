@@ -2,7 +2,7 @@
 
 Directorio de sitios web organizado por categorías, con buscador, favoritos y un **modo admin de prueba** que simula una base de datos usando `localStorage`. Hecho con React y un diseño ochentoso inspirado en los videoclubes.
 
-🔗 **Demo en vivo:** [paginas-al-cuadrado.vercel.app/]([https://TU-DOMINIO.vercel.app](https://paginas-al-cuadrado.vercel.app/))
+🔗 **Demo en vivo:** [[paginas-al-cuadrado.vercel.app/](https://paginas-al-cuadrado.vercel.app/)](https://paginas-al-cuadrado.vercel.app/))
 
 ![Vista principal de Páginas al Cuadrado](docs/captura-principal.png)
 
